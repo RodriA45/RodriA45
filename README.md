@@ -2,65 +2,97 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0A66C2&height=180&section=header&text=¡Hola!%20Soy%20Rodrigo%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0A66C2&center=true&vCenter=true&width=900&height=40&lines=Desarrollador+de+Software+Full+Stack;Python+%7C+Flask+%7C+React;Construyo+APIs+REST+y+sistemas+de+gesti%C3%B3n;Aprendiendo+arquitectura+backend+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0A66C2&center=true&vCenter=true&width=900&height=40&lines=Desarrollador+de+Software+Full+Stack;React+%7C+TypeScript+%7C+Python+%7C+Node.js;Arquitectura+Backend%2C+APIs+y+Sistemas+en+Producci%C3%B3n;Tecnicatura+en+Programaci%C3%B3n+-+UTN+Tucum%C3%A1n+%F0%9F%9A%80" alt="Typing SVG" />
 
-Construyo soluciones reales que aportan valor: aplicaciones web y sistemas de gestión, combinando frontend y backend en productos completos, funcionales y escalables.
+Transformo ideas en soluciones de software reales: aplicaciones web escalables, APIs, automatización y sistemas a medida en producción tanto para equipos técnicos como para clientes.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://rodria45.github.io/rodrigo-antunez-portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigo-antunez-)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rodrigo.antunez.dev@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5493865227220)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://rodria45.github.io/rodrigo-antunez-portfolio/)
 
 </div>
 
 ---
 
-##  Sobre mí
+## Sobre mí
 
-Disfruto transformar ideas en aplicaciones concretas: desde sistemas de escritorio hasta plataformas web con usuarios reales.
-Actualmente estoy en constante aprendizaje, mejorando mis habilidades en **desarrollo backend**, **arquitectura de aplicaciones** y **despliegue en producción**.
+Soy desarrollador **Full Stack** de Tucumán, Argentina, finalizando la **Tecnicatura Universitaria en Programación en la UTN**. Construyo software de punta a punta —desde la base de datos y la arquitectura backend hasta interfaces modernas y rápidas— enfocado en generar impacto real en negocio y producto.
 
--  Trabajando en un **sistema de turnos web** para un negocio real
--  Aprendiendo mejores prácticas de **arquitectura backend**
--  Buscando mi **primera oportunidad profesional** en IT
--  Preguntame sobre **Python, Flask, React o bases de datos relacionales**
-
----
-
-##  Qué sé hacer
-
-- Desarrollo de **aplicaciones web completas** (frontend + backend)
-- Creación de **APIs REST**
-- Diseño y manejo de **bases de datos relacionales**
-- Implementación de **sistemas de gestión para negocios**
-- Deploy y mantenimiento de aplicaciones en producción
+- 🚀 **+4 sistemas en producción real** para clientes comerciales y **+20 proyectos** desarrollados entre web, APIs, tiempo real, desktop (.NET / Python) y automatización.
+- 🏗️ Experiencia diseñando **arquitecturas Backend** (Node.js/Express, Python/Flask), autenticación (OAuth/Supabase) y bases de datos relacionales.
+- 💼 Disponible para sumarme a **equipos de desarrollo IT** o construir **sitios web, landing pages y sistemas de gestión a medida**.
+- 💬 Preguntame sobre **React, TypeScript, Python, Node.js, PostgreSQL o arquitectura Backend**.
 
 ---
 
-##  Tecnologías y Herramientas
+## Proyectos Destacados
+
+| Proyecto | Descripción | Stack | Enlaces |
+| :--- | :--- | :--- | :--- |
+| **Monitoreo 360 — Turnos Web** | Sistema web de turnos en producción para empresa de seguridad electrónica, con agenda sin solapamientos y avisos por WhatsApp y Email. | Python, Flask, PostgreSQL, JS, Render | [Producción](https://monitoreo360seguridad.com/) |
+| **Hogar Mi Casita** | Plataforma web PWA en producción para residencia gerontológica (Buenos Aires y Tucumán), optimizada para SEO local. | React, TypeScript, Vite, PWA, Schema.org | [Producción](https://hogar-mi-casita.onrender.com/) |
+| **URL Miner** | Extractor masivo de URLs desde texto/HTML y puente efímero de texto P2P entre dispositivos por QR sin cuentas ni backend. | React, TypeScript, P2P, Regex Engine | [Demo](https://url-miner.vercel.app/) · [Código](https://github.com/RodriA45/URL-Miner) |
+| **CastWeb** | Plataforma de screen sharing y audio P2P de baja latencia mediante emparejamiento por código de 4 dígitos. | WebRTC, JavaScript, CSS3 | [Demo](https://castweb-wheat.vercel.app/) · [Código](https://github.com/RodriA45/castweb) |
+| **DriverVault Windows** | Aplicación desktop portable (`.exe`) para respaldar drivers vía WMI/SetupAPI con reportes HTML/TXT, instalador `.bat` y tests. | C#, .NET 8 WPF, Windows API, xUnit | [Código](https://github.com/RodriA45/DriverVault-Windows) |
+| **Grúa Robótica 4-DOF** | Sistema de teleoperación en tiempo real con interpolación cinemática suave por puerto serial y soporte para gamepad/teclado. | Python, Arduino (C++), Pygame, Serial | [Código](https://github.com/RodriA45/Grua-Robotica-4dof) |
+
+> Más desarrollos —incluyendo **SIGE** (gestión escolar), **Taller Antunez v7.0** (CRM SQLite) y **APIs de scraping**— disponibles en mi [Portfolio completo](https://rodria45.github.io/rodrigo-antunez-portfolio/).
+
+---
+
+## Qué hago
+
+- **Desarrollo Full Stack:** Aplicaciones web completas (frontend + backend) listas para producción.
+- **Arquitectura Backend & APIs:** APIs REST, autenticación (OAuth/Supabase), scraping y bases de datos relacionales/NoSQL.
+- **Sistemas de Gestión & Desktop:** Software a medida para comercios, talleres e instituciones (web y `.exe`).
+- **Tiempo Real & Experiencias Web:** Streaming P2P con WebRTC, WebSockets, PWAs y gráficos 3D con Three.js.
+
+---
+
+## Tecnologías y Herramientas
 
 <div align="center">
 
-**Lenguajes**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+**Frontend & UI**
+<br/>
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Backend**
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-
-**Frontend**
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
 
-**Bases de Datos**
+**Backend & Bases de Datos**
+<br/>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![C# / .NET 8](https://img.shields.io/badge/C%23_%2F_.NET_8-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-**Herramientas & Entorno**
+**Tiempo Real, 3D & Multimedia**
+<br/>
+![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+
+**Hardware, Desktop & Herramientas**
+<br/>
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
@@ -68,24 +100,16 @@ Actualmente estoy en constante aprendizaje, mejorando mis habilidades en **desar
 
 ---
 
-##  Objetivo
-
-Busco seguir creciendo como desarrollador y conseguir mi primera oportunidad profesional en el mundo IT, aportando soluciones reales y mejorando continuamente mis habilidades.
-
----
-
-##  Contacto
+## Contacto
 
 <div align="center">
 
+🌐 **Portfolio:** [rodria45.github.io/rodrigo-antunez-portfolio](https://rodria45.github.io/rodrigo-antunez-portfolio/)
 📧 **Email:** [rodrigo.antunez.dev@gmail.com](mailto:rodrigo.antunez.dev@gmail.com)
 💼 **LinkedIn:** [rodrigo-antunez-](https://www.linkedin.com/in/rodrigo-antunez-)
 💬 **WhatsApp:** [Escribime](https://wa.me/5493865227220)
-💻 **Portfolio:** [Ver proyectos](https://rodria45.github.io/rodrigo-antunez-portfolio/)
 
-</div>
-
-<div align="center">
+<br/>
 
 <img src="https://visitor-badge.laobi.icu/badge?page_id=RodriA45.RodriA45&left_text=Visitas" alt="Profile Views" />
 
