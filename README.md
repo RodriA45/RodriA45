@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0A66C2&height=175&section=header&text=Rodrigo%20Antunez&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=3B82F6&center=true&vCenter=true&width=760&height=40&lines=Desarrollador+de+Software+Full+Stack;React+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Node.js;Arquitectura+Backend%2C+APIs+y+Sistemas+en+Producci%C3%B3n;UTN+Tucum%C3%A1n+%C2%B7+%2B4+sistemas+en+producci%C3%B3n+real" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=3B82F6&center=true&vCenter=true&width=760&height=40&lines=Desarrollador+de+Software+Full+Stack;React+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Node.js;Arquitectura+Backend%2C+APIs+y+Sistemas+en+Producci%C3%B3n;Sistemas+en+producci%C3%B3n+real+y+software+a+medida" alt="Typing SVG" />
 
 Construyo aplicaciones web escalables, APIs y sistemas de gestión de punta a punta —desde la base de datos y la arquitectura backend hasta la interfaz de usuario—, enfocado en soluciones mantenibles y con impacto real en negocio.
 
@@ -88,7 +88,7 @@ Construyo aplicaciones web escalables, APIs y sistemas de gestión de punta a pu
 
 <div align="center">
 
-<sub>Finalizando la <b>Tecnicatura Universitaria en Programación (UTN)</b> · Tucumán, Argentina · Abierto a oportunidades IT y proyectos freelance.</sub>
+<sub>Tucumán, Argentina · Abierto a oportunidades IT y proyectos freelance.</sub>
 
 <br/><br/>
 
