@@ -19,7 +19,7 @@ Transformo ideas en soluciones de software reales: aplicaciones web escalables, 
 
 Soy desarrollador **Full Stack** de Tucumán, Argentina, finalizando la **Tecnicatura Universitaria en Programación en la UTN**. Construyo software de punta a punta —desde la base de datos y la arquitectura backend hasta interfaces modernas y rápidas— enfocado en generar impacto real en negocio y producto.
 
-- 🚀 **+4 sistemas en producción real** para clientes comerciales y **+20 proyectos** desarrollados entre web, APIs, tiempo real, desktop (.NET / Python) y automatización.
+- 🚀 **+4 sistemas en producción real** para clientes comerciales y **+20 proyectos** desarrollados entre web, APIs, tiempo real, 3D y desktop (`.NET` / `Python`).
 - 🏗️ Experiencia diseñando **arquitecturas Backend** (Node.js/Express, Python/Flask), autenticación (OAuth/Supabase) y bases de datos relacionales.
 - 💼 Disponible para sumarme a **equipos de desarrollo IT** o construir **sitios web, landing pages y sistemas de gestión a medida**.
 - 💬 Preguntame sobre **React, TypeScript, Python, Node.js, PostgreSQL o arquitectura Backend**.
@@ -31,11 +31,11 @@ Soy desarrollador **Full Stack** de Tucumán, Argentina, finalizando la **Tecnic
 | Proyecto | Descripción | Stack | Enlaces |
 | :--- | :--- | :--- | :--- |
 | **Monitoreo 360 — Turnos Web** | Sistema web de turnos en producción para empresa de seguridad electrónica, con agenda sin solapamientos y avisos por WhatsApp y Email. | Python, Flask, PostgreSQL, JS, Render | [Producción](https://monitoreo360seguridad.com/) |
-| **Hogar Mi Casita** | Plataforma web PWA en producción para residencia gerontológica (Buenos Aires y Tucumán), optimizada para SEO local. | React, TypeScript, Vite, PWA, Schema.org | [Producción](https://hogar-mi-casita.onrender.com/) |
+| **Estelar 3D** | Experiencia web 3D interactiva para explorar el sistema solar y exoplanetas con tour guiado, texturas HD, controles orbitales e iluminación en tiempo real. | React, Three.js, WebGL, Framer Motion | [Demo](https://estelar-3-d.vercel.app/) · [Código](https://github.com/RodriA45/Estelar-3D) |
+| **Rutear** | Simulador inteligente de viajes en ruta que calcula combustible, peajes, distancias y paradas con mapas interactivos y contactos de emergencia. | React, JavaScript, CSS, Map APIs | [Demo](https://rutear-simulador-viajes.vercel.app/) |
 | **URL Miner** | Extractor masivo de URLs desde texto/HTML y puente efímero de texto P2P entre dispositivos por QR sin cuentas ni backend. | React, TypeScript, P2P, Regex Engine | [Demo](https://url-miner.vercel.app/) · [Código](https://github.com/RodriA45/URL-Miner) |
 | **CastWeb** | Plataforma de screen sharing y audio P2P de baja latencia mediante emparejamiento por código de 4 dígitos. | WebRTC, JavaScript, CSS3 | [Demo](https://castweb-wheat.vercel.app/) · [Código](https://github.com/RodriA45/castweb) |
 | **DriverVault Windows** | Aplicación desktop portable (`.exe`) para respaldar drivers vía WMI/SetupAPI con reportes HTML/TXT, instalador `.bat` y tests. | C#, .NET 8 WPF, Windows API, xUnit | [Código](https://github.com/RodriA45/DriverVault-Windows) |
-| **Grúa Robótica 4-DOF** | Sistema de teleoperación en tiempo real con interpolación cinemática suave por puerto serial y soporte para gamepad/teclado. | Python, Arduino (C++), Pygame, Serial | [Código](https://github.com/RodriA45/Grua-Robotica-4dof) |
 
 > Más desarrollos —incluyendo **SIGE** (gestión escolar), **Taller Antunez v7.0** (CRM SQLite) y **APIs de scraping**— disponibles en mi [Portfolio completo](https://rodria45.github.io/rodrigo-antunez-portfolio/).
 
